@@ -34,7 +34,7 @@ of a real Cortex-M0 in an STM32F051.
 Two write-ups are included at the root of this repository:
 
 - [Thesis, SCU version](Open-Source_ARM_Cortex_M0_Thesis-SCU_Version.pdf)
-- [Thesis, IEEE format](Open_Source_ARM_Cortex_M0_Thesis_IEEE.pdf)
+- [Thesis, IEEE format](Open_Source_ARM_Cortex_M0_Thesis_IEEE_True.pdf)
 
 They cover the microarchitecture, the timing work needed to match silicon, and
 the verification methodology in full.
